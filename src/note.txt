@@ -1,0 +1,19 @@
+backend/
+   User.java
+   Product.java
+   CartItem.java
+   ShoppingCart.java
+   Order.java
+   ProductDatabase.java
+   AuthenticationService.java
+
+ui/
+   LoginPage.java
+   MenuPage.java
+   ProductPage.java   ← used for cake, donut, ice cream
+   CartPage.java
+   CheckoutPage.java
+
+util/
+   NavigationManager.java
+   ReceiptGenerator.java
